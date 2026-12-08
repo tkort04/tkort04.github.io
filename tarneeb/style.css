@@ -1,0 +1,35 @@
+/* Tarneeb El Shabab pages: the game's navy and brass. Fonts are served from this site. */
+@font-face { font-family: 'Big Shoulders Display'; font-weight: 700; font-display: swap; src: url(/fonts/big-shoulders-display-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Big Shoulders Display'; font-weight: 900; font-display: swap; src: url(/fonts/big-shoulders-display-latin-900-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Familjen Grotesk'; font-weight: 400; font-display: swap; src: url(/fonts/familjen-grotesk-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Familjen Grotesk'; font-weight: 600; font-display: swap; src: url(/fonts/familjen-grotesk-latin-600-normal.woff2) format('woff2'); }
+:root {
+  --felt: #1b2140; --felt-deep: #0b0d16; --felt-lift: #2a3360;
+  --ivory: #f3ece0; --muted: rgba(243, 236, 224, 0.72); --brass: #d9a54c; --line: rgba(217, 165, 76, 0.25);
+  --display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --body: 'Familjen Grotesk', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--felt-deep); }
+body {
+  margin: 0; min-height: 100vh; color: var(--ivory); font-family: var(--body); font-size: 17px; line-height: 1.6;
+  background: radial-gradient(ellipse 90% 60% at 50% 0%, var(--felt-lift), var(--felt) 45%, var(--felt-deep)) no-repeat, var(--felt-deep);
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 6px 18px rgba(0,0,0,0.45); }
+h1, h2 { font-family: var(--display); text-transform: uppercase; letter-spacing: 0.03em; line-height: 1; text-wrap: balance; }
+h1 { font-size: 42px; font-weight: 900; margin: 0; }
+h1 span { color: var(--brass); }
+h1 small { display: block; font-family: system-ui, -apple-system, 'Geeza Pro', sans-serif; font-size: 18px; font-weight: 700; color: var(--brass); text-transform: none; letter-spacing: 0; margin-top: 6px; text-align: left; }
+h2 { font-size: 24px; font-weight: 700; color: var(--brass); margin: 36px 0 8px; letter-spacing: 0.08em; }
+p, li { color: var(--muted); max-width: 65ch; }
+strong { color: var(--ivory); font-weight: 600; }
+a { color: var(--brass); }
+ul { padding-left: 20px; }
+.lede { font-size: 19px; color: var(--ivory); }
+.small { font-size: 14px; }
+.contact { display: inline-block; margin: 4px 0; padding: 12px 20px; border-radius: 12px; background: var(--brass); color: #11131c; font-family: var(--display); font-weight: 900; font-size: 20px; letter-spacing: 0.05em; text-decoration: none; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; }
+nav a { white-space: nowrap; }
